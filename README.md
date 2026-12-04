@@ -23,6 +23,12 @@ Many custom and official QUADRO® layouts (e.g., from the public QUADRO Model Da
 - [**36 Curated QUADRO Build Ideas by Age, Room Space & Kit Series**](https://qframe3d.com/en/build-ideas/)
 - [**QUADRO vs. Pikler Triangle vs. Tubelox (Honest Parent Comparison)**](https://qframe3d.com/en/quadro-vs-pikler-tubelox/)
 
+### Deutsch (`/de/` · DACH Guides & `.qdf`-Viewer)
+- [**QFrame 3D Deutsch – Interaktive 3D-Bauanleitungen für QUADRO**](https://qframe3d.com/de/)
+- [**QUADRO `.qdf`-Dateien auf Mac, iPad & iPhone öffnen (Browser-Viewer)**](https://qframe3d.com/de/qdf-oeffnen-mac-ipad/)
+- [**QUADRO gebraucht ohne Anleitung? Rohrlängen-Farbcode & Soforthilfe**](https://qframe3d.com/de/gebraucht-ohne-anleitung/)
+- [**QUADRO Bauideen fürs Kinderzimmer (Montessori-Lernturm, Spielhaus & mehr)**](https://qframe3d.com/de/bauideen/)
+
 ---
 
 ## 2. Quick Tube Length Color-Coding Reference
