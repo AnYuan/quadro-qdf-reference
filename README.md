@@ -13,9 +13,15 @@ Many custom and official QUADRO® layouts (e.g., from the public QUADRO Model Da
 - **Important disambiguation:** Both **QUADRO climbing frame blueprints** and older **Quicken accounting databases** share the `.qdf` file extension. This guide strictly covers **QUADRO climbing frame `.qdf` files**.
 - **Why Apple households get stuck:** The classic QUADRO 3D desktop software was originally built for Windows PCs, leaving MacBook, iPad, and iPhone users unable to inspect `.qdf` files natively.
 - **Browser workaround (no VM or install):**
-  1. Open [**QFrame 3D Model Library**](https://qframe3d.com/?lang=en#/library) in Safari, Chrome, or Edge.
-  2. Click **Import `.qdf`** and pick your local `.qdf` file (parsed locally in your browser).
+  1. Open the dedicated [**Open `.qdf` on Mac & iPad Browser Tool**](https://qframe3d.com/en/open-qdf-on-mac-ipad/) (or the [**QFrame 3D Model Library**](https://qframe3d.com/?lang=en#/library)) in Safari, Chrome, or Edge.
+  2. Drag and drop your local `.qdf` file (parsed locally in your browser—zero upload).
   3. Inspect the **Step 0 finished 3D model, `L × W × H` dimensions, and floor footprint for free** before laying out a single pipe. *(Full step-by-step assembly planning for custom `.qdf` files is available via optional Annual/Lifetime VIP.)*
+
+### Useful Interactive Guides & Tools
+- [**How to Open `.qdf` Files on Mac, iPad & iPhone (Live Browser Preview)**](https://qframe3d.com/en/open-qdf-on-mac-ipad/)
+- [**Bought Used QUADRO Without a Manual? 4-Color Tube Length Reference**](https://qframe3d.com/en/missing-manual-used-quadro/)
+- [**36 Curated QUADRO Build Ideas by Age, Room Space & Kit Series**](https://qframe3d.com/en/build-ideas/)
+- [**QUADRO vs. Pikler Triangle vs. Tubelox (Honest Parent Comparison)**](https://qframe3d.com/en/quadro-vs-pikler-tubelox/)
 
 ---
 
