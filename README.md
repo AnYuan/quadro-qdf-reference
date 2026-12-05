@@ -18,6 +18,8 @@ Many custom and official QUADRO® layouts (e.g., from the public QUADRO Model Da
   3. Inspect the **Step 0 finished 3D model, `L × W × H` dimensions, and floor footprint for free** before laying out a single pipe. *(Full step-by-step assembly planning for custom `.qdf` files is available via optional Annual/Lifetime VIP.)*
 
 ### Useful Interactive Guides & Tools
+- [**QUADRO Parts Matcher — What Can I Build With My Kits & Loose Parts?**](https://qframe3d.com/en/parts-matcher/)
+- [**QUADRO Room Size & Footprint Finder (ft/in & cm, 90° Rotation)**](https://qframe3d.com/en/room-size-finder/)
 - [**How to Open `.qdf` Files on Mac, iPad & iPhone (Live Browser Preview)**](https://qframe3d.com/en/open-qdf-on-mac-ipad/)
 - [**Bought Used QUADRO Without a Manual? 4-Color Tube Length Reference**](https://qframe3d.com/en/missing-manual-used-quadro/)
 - [**36 Curated QUADRO Build Ideas by Age, Room Space & Kit Series**](https://qframe3d.com/en/build-ideas/)
